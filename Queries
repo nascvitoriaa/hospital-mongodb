@@ -1,0 +1,91 @@
+ 1. Consultas 2020 + média das consultas particulares de 2020
+db.consultas.find({
+  dataHora: { $gte: ISODate("2020-01-01"), $lt: ISODate("2021-01-01") }
+})
+
+db.consultas.aggregate([
+  { $match: { dataHora: { $gte: ISODate("2020-01-01"), $lt: ISODate("2021-01-01") }, valor: { $ne: null } } },
+  { $group: { _id: null, media: { $avg: "$valor" } } }
+])
+
+ 2. Internações com alta depois da data prevista
+db.internacoes.find({
+  $expr: { $gt: ["$data_alta", "$data_prevista_alta"] }
+})
+
+3. Primeiro receituário de consulta
+db.consultas.find({ receituario: { $exists: true, $ne: [] } }).sort({ dataHora: 1 }).limit(1)
+
+4. Consulta com maior e menor valor (sem convênio)
+db.consultas.find({ convenio_id: null }).sort({ valor: -1 }).limit(1)
+db.consultas.find({ convenio_id: null }).sort({ valor: 1 }).limit(1)
+
+5. Internações com valor total
+db.internacoes.aggregate([
+  { $lookup: { from: "quartos", localField: "quarto_id", foreignField: "_id", as: "quarto" }},
+  { $unwind: "$quarto" },
+  { $lookup: { from: "tiposQuarto", localField: "quarto.tipo_id", foreignField: "_id", as: "tipo" }},
+  { $unwind: "$tipo" },
+  { $addFields: {
+      dias: { $divide: [ { $subtract: ["$data_alta", "$data_entrada"] }, 1000*60*60*24 ] },
+      total: { $multiply: [
+        { $divide: [ { $subtract: ["$data_alta", "$data_entrada"] }, 1000*60*60*24 ] },
+        "$tipo.valor_diaria"
+      ]}
+  }}
+])
+
+ 6. Internações em apartamento (data, procedimento, quarto)
+db.internacoes.aggregate([
+  { $lookup: { from: "quartos", localField: "quarto_id", foreignField: "_id", as:"quarto" } },
+  { $unwind: "$quarto" },
+  { $lookup: { from:"tiposQuarto", localField:"quarto.tipo_id", foreignField:"_id", as:"tipo"} },
+  { $unwind:"$tipo" },
+  { $match:{ "tipo.tipo":"Apartamento" }},
+  { $project:{ data_entrada:1, procedimentos:1, "quarto.numero":1 }}
+])
+
+ 7. Paciente menor de 18 em consulta NÃO de pediatria
+db.consultas.aggregate([
+  { $lookup:{ from:"pacientes", localField:"paciente_id", foreignField:"_id", as:"pac" }},
+  { $unwind:"$pac" },
+  { $addFields:{ idade: { $dateDiff:{ startDate:"$pac.data_nasc", endDate:"$dataHora", unit:"year" }}}},
+  { $match:{ idade:{ $lt:18 }, especialidade:{ $ne:"Pediatria" }}},
+  { $project:{ paciente:"$pac.nome", dataHora:1, especialidade:1 }}
+])
+
+ 8. Internações por gastro em enfermaria
+db.internacoes.aggregate([
+  { $lookup:{ from:"medicos", localField:"medico_id", foreignField:"_id", as:"med" }},
+  { $unwind:"$med" },
+  { $match:{ "med.especialidades":"Gastroenterologia" }},
+  { $lookup:{ from:"quartos", localField:"quarto_id", foreignField:"_id", as:"quarto" }},
+  { $unwind:"$quarto" },
+  { $lookup:{ from:"tiposQuarto", localField:"quarto.tipo_id", foreignField:"_id", as:"tipo" }},
+  { $unwind:"$tipo" },
+  { $match:{ "tipo.tipo":"Enfermaria" }},
+  { $lookup:{ from:"pacientes", localField:"paciente_id", foreignField:"_id", as:"pac" }},
+  { $unwind:"$pac" },
+  { $project:{ paciente:"$pac.nome", medico:"$med.nome", data_entrada:1, procedimentos:1 }}
+])
+
+ 9. Médicos + quantidade de consultas
+db.consultas.aggregate([
+  { $group:{ _id:"$medico_id", total:{ $sum:1 }}},
+  { $lookup:{ from:"medicos", localField:"_id", foreignField:"_id", as:"med" }},
+  { $unwind:"$med" },
+  { $project:{ medico:"$med.nome", crm:"$med.crm", totalConsultas:"$total" }}
+])
+
+10. Médicos com nome contendo "Gabriel"
+db.medicos.find({ nome:/Gabriel/i })
+
+ 11. Enfermeiros com mais de uma internação
+db.internacoes.aggregate([
+  { $unwind:"$enfermeiros" },
+  { $group:{ _id:"$enfermeiros", total:{ $sum:1 }}},
+  { $match:{ total:{ $gt:1 }}},
+  { $lookup:{ from:"enfermeiros", localField:"_id", foreignField:"_id", as:"enf" }},
+  { $unwind:"$enf" },
+  { $project:{ nome:"$enf.nome", coren:"$enf.coren", total:1 }}
+])
