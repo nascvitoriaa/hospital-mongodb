@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "650000000000000000000021"
+  },
+  "tipo": "Apartamento",
+  "descricao": "Apartamento privativo",
+  "valor_diaria": 500
+},
+{
+  "_id": {
+    "$oid": "650000000000000000000022"
+  },
+  "tipo": "Quarto Duplo",
+  "descricao": "Quarto para dois pacientes",
+  "valor_diaria": 300
+},
+{
+  "_id": {
+    "$oid": "650000000000000000000023"
+  },
+  "tipo": "Enfermaria",
+  "descricao": "Enfermaria coletiva",
+  "valor_diaria": 150
+}]

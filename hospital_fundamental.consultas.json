@@ -1,0 +1,546 @@
+[{
+  "_id": {
+    "$oid": "650000000000000000060001"
+  },
+  "dataHora": {
+    "$date": "2015-01-05T09:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010001"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020001"
+  },
+  "especialidade": "Cardiologia",
+  "valor": 250,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Atenolol",
+      "quantidade": "30 comprimidos",
+      "instrucoes": "1x ao dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060002"
+  },
+  "dataHora": {
+    "$date": "2015-03-10T10:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010002"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020004"
+  },
+  "especialidade": "Pediatria",
+  "valor": null,
+  "convenio_id": {
+    "$oid": "650000000000000000000011"
+  },
+  "numero_carteira": "SJ-0001",
+  "receituario": [
+    {
+      "medicamento": "Solução Ringer",
+      "quantidade": "500ml",
+      "instrucoes": "IV conforme prescrição"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060003"
+  },
+  "dataHora": {
+    "$date": "2016-05-20T14:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010003"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020003"
+  },
+  "especialidade": "Gastroenterologia",
+  "valor": 320,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Omeprazol",
+      "quantidade": "30 cps",
+      "instrucoes": "1x ao dia antes do jantar"
+    },
+    {
+      "medicamento": "Domperidona",
+      "quantidade": "20 cps",
+      "instrucoes": "2x ao dia após refeições"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060004"
+  },
+  "dataHora": {
+    "$date": "2016-08-12T08:30:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010004"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020009"
+  },
+  "especialidade": "Dermatologia",
+  "valor": 180,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Creme X",
+      "quantidade": "1 bisnaga",
+      "instrucoes": "Aplicar 2x ao dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060005"
+  },
+  "dataHora": {
+    "$date": "2017-02-22T11:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010008"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020002"
+  },
+  "especialidade": "Pediatria",
+  "valor": null,
+  "convenio_id": {
+    "$oid": "650000000000000000000012"
+  },
+  "numero_carteira": "BV-2222",
+  "receituario": [
+    {
+      "medicamento": "Paracetamol",
+      "quantidade": "20 cps",
+      "instrucoes": "Conforme febre"
+    },
+    {
+      "medicamento": "Xarope ABC",
+      "quantidade": "200ml",
+      "instrucoes": "5ml 3x/dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060006"
+  },
+  "dataHora": {
+    "$date": "2017-05-30T09:30:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010006"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020006"
+  },
+  "especialidade": "Ortopedia",
+  "valor": 220,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Analgésico Y",
+      "quantidade": "10 cps",
+      "instrucoes": "1 a cada 8h"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060007"
+  },
+  "dataHora": {
+    "$date": "2018-01-10T15:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010009"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020013"
+  },
+  "especialidade": "Gastroenterologia",
+  "valor": null,
+  "convenio_id": {
+    "$oid": "650000000000000000000011"
+  },
+  "numero_carteira": "SJ-0044",
+  "receituario": [
+    {
+      "medicamento": "Ranitidina",
+      "quantidade": "30 cps",
+      "instrucoes": "1x ao dia"
+    },
+    {
+      "medicamento": "Probiótico",
+      "quantidade": "20 cps",
+      "instrucoes": "1x ao dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060008"
+  },
+  "dataHora": {
+    "$date": "2018-03-15T16:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010004"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020010"
+  },
+  "especialidade": "Dermatologia",
+  "valor": 190,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Pomada Z",
+      "quantidade": "1 bisnaga",
+      "instrucoes": "Aplicar 2x dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060009"
+  },
+  "dataHora": {
+    "$date": "2018-05-20T10:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010001"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020005"
+  },
+  "especialidade": "Clínica Geral",
+  "valor": 150,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Dipirona",
+      "quantidade": "10 cps",
+      "instrucoes": "Se dor"
+    },
+    {
+      "medicamento": "Vitamina D",
+      "quantidade": "30 cps",
+      "instrucoes": "1x semana"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060010"
+  },
+  "dataHora": {
+    "$date": "2019-04-02T09:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010005"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020011"
+  },
+  "especialidade": "Cardiologia",
+  "valor": null,
+  "convenio_id": {
+    "$oid": "650000000000000000000011"
+  },
+  "numero_carteira": "SJ-0099",
+  "receituario": [
+    {
+      "medicamento": "Losartana",
+      "quantidade": "30 cps",
+      "instrucoes": "1x dia"
+    },
+    {
+      "medicamento": "Aspirina",
+      "quantidade": "30 cps",
+      "instrucoes": "1x dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060011"
+  },
+  "dataHora": {
+    "$date": "2019-06-15T11:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010010"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020014"
+  },
+  "especialidade": "Dermatologia",
+  "valor": 200,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Creme A",
+      "quantidade": "1 bisnaga",
+      "instrucoes": "Aplicar à noite"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060012"
+  },
+  "dataHora": {
+    "$date": "2019-08-20T13:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010003"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020009"
+  },
+  "especialidade": "Gastroenterologia",
+  "valor": 330,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Pantoprazol",
+      "quantidade": "30 cps",
+      "instrucoes": "1x dia"
+    },
+    {
+      "medicamento": "Antiespasmódico",
+      "quantidade": "20 cps",
+      "instrucoes": "2x dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060013"
+  },
+  "dataHora": {
+    "$date": "2020-02-14T10:30:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010011"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020015"
+  },
+  "especialidade": "Clínica Geral",
+  "valor": 120,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "X",
+      "quantidade": "10 cps",
+      "instrucoes": "1x dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060014"
+  },
+  "dataHora": {
+    "$date": "2020-06-01T09:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010008"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020008"
+  },
+  "especialidade": "Pediatria",
+  "valor": null,
+  "convenio_id": {
+    "$oid": "650000000000000000000012"
+  },
+  "numero_carteira": "BV-5555",
+  "receituario": [
+    {
+      "medicamento": "Antitérmico",
+      "quantidade": "10 cps",
+      "instrucoes": "Conforme febre"
+    },
+    {
+      "medicamento": "Xarope B",
+      "quantidade": "100ml",
+      "instrucoes": "5ml 3x/dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060015"
+  },
+  "dataHora": {
+    "$date": "2020-09-10T15:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010007"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020012"
+  },
+  "especialidade": "Neurologia",
+  "valor": 280,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Neuromed",
+      "quantidade": "20 cps",
+      "instrucoes": "1x dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060016"
+  },
+  "dataHora": {
+    "$date": "2021-01-05T08:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010002"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020010"
+  },
+  "especialidade": "Pediatria",
+  "valor": null,
+  "convenio_id": {
+    "$oid": "650000000000000000000011"
+  },
+  "numero_carteira": "SJ-1111",
+  "receituario": [
+    {
+      "medicamento": "Vitamina C",
+      "quantidade": "30 cps",
+      "instrucoes": "1x dia"
+    },
+    {
+      "medicamento": "Xarope C",
+      "quantidade": "150ml",
+      "instrucoes": "5ml 3x/dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060017"
+  },
+  "dataHora": {
+    "$date": "2021-03-20T10:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010004"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020001"
+  },
+  "especialidade": "Dermatologia",
+  "valor": 210,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Pomada Q",
+      "quantidade": "1 bisnaga",
+      "instrucoes": "Aplicar 2x/dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060018"
+  },
+  "dataHora": {
+    "$date": "2021-06-18T14:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010003"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020005"
+  },
+  "especialidade": "Gastroenterologia",
+  "valor": 350,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Inibidor de bomba",
+      "quantidade": "30 cps",
+      "instrucoes": "1x dia"
+    },
+    {
+      "medicamento": "Procinético",
+      "quantidade": "20 cps",
+      "instrucoes": "2x dia"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060019"
+  },
+  "dataHora": {
+    "$date": "2021-09-09T09:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010006"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020014"
+  },
+  "especialidade": "Ortopedia",
+  "valor": 240,
+  "convenio_id": null,
+  "receituario": [
+    {
+      "medicamento": "Analgesico",
+      "quantidade": "15 cps",
+      "instrucoes": "Se dor"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "650000000000000000060020"
+  },
+  "dataHora": {
+    "$date": "2021-12-20T11:00:00.000Z"
+  },
+  "medico_id": {
+    "$oid": "650000000000000000010012"
+  },
+  "paciente_id": {
+    "$oid": "650000000000000000020009"
+  },
+  "especialidade": "Cardiologia",
+  "valor": null,
+  "convenio_id": {
+    "$oid": "650000000000000000000012"
+  },
+  "numero_carteira": "BV-7777",
+  "receituario": [
+    {
+      "medicamento": "Beta-blocker",
+      "quantidade": "30 cps",
+      "instrucoes": "1x dia"
+    }
+  ]
+}]

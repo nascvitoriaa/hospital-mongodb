@@ -1,0 +1,280 @@
+[{
+  "_id": {
+    "$oid": "650000000000000000010001"
+  },
+  "nome": "Dr. Gabriel Alves",
+  "data_nascimento": {
+    "$date": "1980-05-12T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Clínica Geral"
+  ],
+  "tipo": "Generalista",
+  "contato": {
+    "telefone": "(11)90000-0001",
+    "email": "gabriel.alves@hf.com"
+  },
+  "documentos": {
+    "CPF": "111.111.111-11",
+    "RG": "1.111.111"
+  },
+  "crm": "SP12345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010002"
+  },
+  "nome": "Dra. Marina Souza",
+  "data_nascimento": {
+    "$date": "1978-03-03T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Pediatria"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0002",
+    "email": "marina.souza@hf.com"
+  },
+  "documentos": {
+    "CPF": "222.222.222-22",
+    "RG": "2.222.222"
+  },
+  "crm": "SP22334",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010003"
+  },
+  "nome": "Dr. Pedro Henrique",
+  "data_nascimento": {
+    "$date": "1985-09-10T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Gastroenterologia"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0003",
+    "email": "pedro.h@hf.com"
+  },
+  "documentos": {
+    "CPF": "333.333.333-33",
+    "RG": "3.333.333"
+  },
+  "crm": "SP32345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010004"
+  },
+  "nome": "Dra. Ana Clara",
+  "data_nascimento": {
+    "$date": "1990-01-20T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Dermatologia"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0004",
+    "email": "ana.clara@hf.com"
+  },
+  "documentos": {
+    "CPF": "444.444.444-44",
+    "RG": "4.444.444"
+  },
+  "crm": "SP42345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010005"
+  },
+  "nome": "Dr. Rodrigo Martins",
+  "data_nascimento": {
+    "$date": "1975-07-07T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Cardiologia"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0005",
+    "email": "rodrigo@hf.com"
+  },
+  "documentos": {
+    "CPF": "555.555.555-55",
+    "RG": "5.555.555"
+  },
+  "crm": "SP52345",
+  "em_atividade": false
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010006"
+  },
+  "nome": "Dra. Camila Reis",
+  "data_nascimento": {
+    "$date": "1988-11-11T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Ortopedia"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0006",
+    "email": "camila.reis@hf.com"
+  },
+  "documentos": {
+    "CPF": "666.666.666-66",
+    "RG": "6.666.666"
+  },
+  "crm": "SP62345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010007"
+  },
+  "nome": "Dr. Lucas Gabriel",
+  "data_nascimento": {
+    "$date": "1992-02-02T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Neurologia"
+  ],
+  "tipo": "Residente",
+  "contato": {
+    "telefone": "(11)90000-0007",
+    "email": "lucas.gabriel@hf.com"
+  },
+  "documentos": {
+    "CPF": "777.777.777-77",
+    "RG": "7.777.777"
+  },
+  "crm": "SP72345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010008"
+  },
+  "nome": "Dra. Juliana Pires",
+  "data_nascimento": {
+    "$date": "1982-04-25T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Pediatria",
+    "Clínica Geral"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0008",
+    "email": "juliana@hf.com"
+  },
+  "documentos": {
+    "CPF": "888.888.888-88",
+    "RG": "8.888.888"
+  },
+  "crm": "SP82345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010009"
+  },
+  "nome": "Dr. Felipe Santos",
+  "data_nascimento": {
+    "$date": "1984-06-30T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Gastroenterologia",
+    "Clínica Geral"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0009",
+    "email": "felipe@hf.com"
+  },
+  "documentos": {
+    "CPF": "999.999.999-99",
+    "RG": "9.999.999"
+  },
+  "crm": "SP92345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010010"
+  },
+  "nome": "Dra. Isabel Ferreira",
+  "data_nascimento": {
+    "$date": "1991-12-05T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Dermatologia",
+    "Estética"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0010",
+    "email": "isabel@hf.com"
+  },
+  "documentos": {
+    "CPF": "101.010.101-10",
+    "RG": "10.101.010"
+  },
+  "crm": "SP10345",
+  "em_atividade": true
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010011"
+  },
+  "nome": "Dr. Mateus Gabriel",
+  "data_nascimento": {
+    "$date": "1979-08-08T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Clínica Geral"
+  ],
+  "tipo": "Generalista",
+  "contato": {
+    "telefone": "(11)90000-0011",
+    "email": "mateus@hf.com"
+  },
+  "documentos": {
+    "CPF": "111.222.333-44",
+    "RG": "11.111.111"
+  },
+  "crm": "SP11345",
+  "em_atividade": false
+},
+{
+  "_id": {
+    "$oid": "650000000000000000010012"
+  },
+  "nome": "Dra. Carla Nunes",
+  "data_nascimento": {
+    "$date": "1987-10-15T00:00:00.000Z"
+  },
+  "especialidades": [
+    "Cardiologia",
+    "Clínica Geral"
+  ],
+  "tipo": "Especialista",
+  "contato": {
+    "telefone": "(11)90000-0012",
+    "email": "carla@hf.com"
+  },
+  "documentos": {
+    "CPF": "121.212.121-12",
+    "RG": "12.121.212"
+  },
+  "crm": "SP12355",
+  "em_atividade": true
+}]
